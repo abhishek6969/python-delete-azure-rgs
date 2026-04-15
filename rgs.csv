@@ -1,0 +1,6 @@
+ResourceGroup,Subscription,Status,Error,Timestamp
+DefaultResourceGroup-DEWC,sub-1
+GOI-CONSTRAINT,sub-1
+GOI-CONSTRAINT,sub-3
+GOI-CONSTRAINT,sub-4
+rg-cap-prd,sub-4

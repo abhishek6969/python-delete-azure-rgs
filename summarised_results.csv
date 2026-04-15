@@ -1,0 +1,33 @@
+ResourceGroup,Subscription,Status,Error,Timestamp
+GOI-CONSTRAINT,BA.PT.EM.NUCERA.Aspion.Prod,Success,,2026-04-14T13:26:53.592790
+NetworkWatcherRG,BA.PT.EM.NUCERA.Aspion.Prod,Success,,2026-04-14T13:26:58.877167
+TKPT-NUCERA-P-AVD-RG01,BA.PT.EM.NUCERA.Aspion.Prod,Success,,2026-04-14T13:27:02.204129
+TKPT-NUCERA-P-Backup-RG01,BA.PT.EM.NUCERA.Aspion.Prod,Success,,2026-04-14T13:27:06.179764
+TKPT-NUCERA-P-Backup-RG021,BA.PT.EM.NUCERA.Aspion.Prod,Success,,2026-04-14T13:27:12.280005
+TKPT-NUCERA-P-Monitoring-RG01,BA.PT.EM.NUCERA.Aspion.Prod,Success,,2026-04-14T13:27:18.322872
+TKPT-NUCERA-P-Networks-RG01,BA.PT.EM.NUCERA.Aspion.Prod,Success,,2026-04-14T13:27:23.166229
+TKPT-NUCERA-P-Security-RG01,BA.PT.EM.NUCERA.Aspion.Prod,Success,,2026-04-14T13:27:28.667438
+TKPT-NUCERA-P-Storage-RG01,BA.PT.EM.NUCERA.Aspion.Prod,Success,,2026-04-14T13:27:35.834292
+DefaultResourceGroup-DEWC,BU.Nucera.Tracker.PRD,Success,,2026-04-14T13:36:41.866366
+GOI-CONSTRAINT,BU.Nucera.SldEdge.PRD,Success,,2026-04-14T13:36:48.476394
+GOI-CONSTRAINT,BU.Nucera.Tracker.PRD,Success,,2026-04-14T13:36:56.118488
+GOI-CONSTRAINT,BU.Nucera.VeeamBackup01.PRD,Success,,2026-04-14T13:37:04.202489
+GOI-CONSTRAINT,BU.Nucera.KnowledgeCenter.PRD,Success,,2026-04-14T13:37:12.969332
+LogAnalyticsDefaultResources,BU.Nucera.Tracker.PRD,Success,,2026-04-14T13:37:19.636535
+NetworkWatcherRG,BU.Nucera.SldEdge.PRD,Success,,2026-04-14T13:37:25.800210
+NetworkWatcherRG,BU.Nucera.Tracker.PRD,Success,,2026-04-14T13:37:32.544301
+NetworkWatcherRG,BU.Nucera.VeeamBackup01.PRD,Success,,2026-04-14T13:37:40.046643
+NetworkWatcherRG,BU.Nucera.KnowledgeCenter.PRD,Success,,2026-04-14T13:37:46.948093
+rg-app-sldedge-prd-gwc-app,BU.Nucera.SldEdge.PRD,Success,,2026-04-14T13:37:51.381660
+rg-app-tracker-prd-cae,BU.Nucera.Tracker.PRD,Success,,2026-04-14T13:37:57.775950
+rg-app-tracker-prd-gwc-cr,BU.Nucera.Tracker.PRD,Success,,2026-04-14T13:38:05.702953
+rg-app-tracker-prd-gwc-sql,BU.Nucera.Tracker.PRD,Success,,2026-04-14T13:38:12.111001
+rg-app-tracker-prd-gwc-storage,BU.Nucera.Tracker.PRD,Success,,2026-04-14T13:38:18.471622
+rg-app-tracker-prd-LCOHa-cae-env-infra,BU.Nucera.Tracker.PRD,Failed,"ERROR: (DenyAssignmentAuthorizationFailed) The client 'a10780809.11.1@tktenant.net' with object id '3f0ee33c-2645-4e71-8c65-f2d9b59ad14f' has permission to perform action 'Microsoft.Resources/subscriptions/resourcegroups/delete' on scope '/subscriptions/91791e62-023a-485a-87a5-f4c9bbaf647b/resourcegroups/rg-app-tracker-prd-LCOHa-cae-env-infra'; however, the access is denied because of the deny assignment with name 'Container Apps Managed Resource Group Deny Assignment c4fd9c23-a620-42fb-a825-2e3fc575f0be' and Id 'c4fd9c23a62042fba8252e3fc575f0be' at scope '/subscriptions/91791e62-023a-485a-87a5-f4c9bbaf647b/resourceGroups/rg-app-tracker-prd-LCOHa-cae-env-infra'.
+Code: DenyAssignmentAuthorizationFailed
+Message: The client 'a10780809.11.1@tktenant.net' with object id '3f0ee33c-2645-4e71-8c65-f2d9b59ad14f' has permission to perform action 'Microsoft.Resources/subscriptions/resourcegroups/delete' on scope '/subscriptions/91791e62-023a-485a-87a5-f4c9bbaf647b/resourcegroups/rg-app-tracker-prd-LCOHa-cae-env-infra'; however, the access is denied because of the deny assignment with name 'Container Apps Managed Resource Group Deny Assignment c4fd9c23-a620-42fb-a825-2e3fc575f0be' and Id 'c4fd9c23a62042fba8252e3fc575f0be' at scope '/subscriptions/91791e62-023a-485a-87a5-f4c9bbaf647b/resourceGroups/rg-app-tracker-prd-LCOHa-cae-env-infra'.",2026-04-14T13:38:23.060843
+rg-app-vbckp01-prd-gwc-storage,BU.Nucera.VeeamBackup01.PRD,Success,,2026-04-14T13:38:29.854256
+rg-log-global-prod-001,BU.Nucera.SldEdge.PRD,Success,,2026-04-14T13:38:36.640427
+rg-log-global-prod-001,BU.Nucera.Tracker.PRD,Success,,2026-04-14T13:38:42.461072
+rg-log-global-prod-001,BU.Nucera.VeeamBackup01.PRD,Success,,2026-04-14T13:38:48.520797
+rg-log-global-prod-001,BU.Nucera.KnowledgeCenter.PRD,Success,,2026-04-14T13:38:54.800801
